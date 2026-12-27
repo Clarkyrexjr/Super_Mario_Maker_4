@@ -6,7 +6,9 @@ There are 2 ways to play the game.
 
 Option 1: In your browser: https://github.com/Clarkyrexjr/Super-Mario-Maker-4/releases/tag/html
 
-Option 2: Download and install the game: https://github.com/Clarkyrexjr/Super-Mario-Maker-4/releases/tag/EXE
+Option 2: Download and install the game on your computer: https://github.com/Clarkyrexjr/Super-Mario-Maker-4/releases/tag/EXE
+
+(The game is also available for Android and can be found in the releases page)
 
 I have attached a .ICO file containing the game's icon. You can use this to change the icon shown on the desktop short cut.
 # how to play:
