@@ -23,7 +23,7 @@ Crouch / Use Door: S or Down Arrow
 Each powerup has unique abilities, experiment with
 the controls to learn each one!
 
-To return to the main menu press the escape key
+To return to the main menu press the back button located at the top right corner of the screen.
 
 for even more content check out the attached ZIP file titled: "Story Mode" extract the ZIP file to get a folder that contains worlds
 1-7. On the main menu of the game, select play, then load world, and import the ".SMM4" file containing the world you want to play.
