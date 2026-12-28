@@ -1,12 +1,7 @@
 # Description:
 This is a mod of the scratch game "Super Mario Maker 4" by: "BenjaminWins11" on Scratch.
-This mod of the game allows you to play the game as a full application that you can download.
-# Instructions:
-There are 2 ways to play the game.
-
-Option 1: In your browser: https://github.com/Clarkyrexjr/Super-Mario-Maker-4/releases/tag/html
-
-Option 2: Download and install the game on your computer: https://github.com/Clarkyrexjr/Super-Mario-Maker-4/releases/tag/EXE
+# Get the Game:
+https://github.com/Clarkyrexjr/Super-Mario-Maker-4/releases/tag/html
 
 I have attached a .ICO file containing the game's icon. You can use this to change the icon shown on the desktop short cut.
 # how to play:
