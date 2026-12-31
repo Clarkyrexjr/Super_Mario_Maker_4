@@ -1,9 +1,9 @@
 # Description:
-This is a mod of the scratch game "Super Mario Maker 4" by: "BenjaminWins11" on Scratch.
+This is a mod of the scratch game "Super Mario Maker 4" by: "BenjaminWins11" on Scratch that adds even more content and expands on preestablished game mechanics.
 # Get the Game:
 https://github.com/Clarkyrexjr/Super-Mario-Maker-4/releases/tag/html
 
-I have attached a .ICO file containing the game's icon. You can use this to change the icon shown on the desktop short cut.
+I have attached a .ICO file containing the game's icon. You can use this as the game's icon if you choose to create a short cut.
 # how to play:
 Maker Controls:
 Movement: WASD or Arrow keys
@@ -19,8 +19,6 @@ Each powerup has unique abilities, experiment with
 the controls to learn each one!
 
 To return to the main menu press the back button located at the top right corner of the screen.
-
-for even more content check out this Scratch from: https://scratch.mit.edu/discuss/topic/743192/ with lots of level codes that you can convert here: https://github.com/Clarkyrexjr/Super_Mario_Maker_4/releases/tag/Tools
 # Credits:
 Coding done 99% by: "BenjaminWins11" on Scratch. (The other 1% was done by me)
 Most assets used belong to Nintendo, from: "Super Mario All-Stars" and "Super Mario Maker 2"
