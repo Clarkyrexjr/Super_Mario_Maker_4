@@ -22,6 +22,5 @@ To return to the main menu press the back button located at the top right corner
 # Credits:
 Coding done 99% by: "BenjaminWins11" on Scratch. (The other 1% was done by me)
 Most assets used belong to Nintendo, from: "Super Mario All-Stars" and "Super Mario Maker 2"
-Art for the Propeller Suit and Cloud Mario powerups was made by: "ThatAnimationDude" on Scratch.
 
 Check out the original game on Scratch here: https://scratch.mit.edu/projects/753049043/
