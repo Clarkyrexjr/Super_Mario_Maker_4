@@ -20,7 +20,7 @@ the controls to learn each one!
 
 To return to the main menu press the menu button located at the top right corner of the screen.
 
-Also, if you try to import an invalid file the game will let you know that it's going to crash by playing Windows XP sounds.
+Also, if you try to import an invalid file the game will let you know that it's going to crash by playing Windows XP sounds. If you want to see it for yourself I have attached an "invalid file" for you to download.
 # Credits:
 Coding done 99% by: "BenjaminWins11" on Scratch. (The other 1% was done by me)
 Most assets used belong to Nintendo, from: "Super Mario All-Stars" and "Super Mario Maker 2"
